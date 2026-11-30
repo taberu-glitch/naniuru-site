@@ -4,9 +4,21 @@
 <meta charset="UTF-8">
 <meta name="robots" content="noindex, nofollow"> <!-- テスト公開中：本番公開時にこの行を削除 -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>買取お役立ちブログ｜ナニウル</title>
-<meta name="description" content="ナニウルスタッフがお送りする買取お役立ちブログ。買取実績や高く売るコツを鑑定士がご紹介します。">
+<title>買取実績・お役立ちブログ｜買取/販売ナニウル（八王子）</title>
+<meta name="description" content="八王子の買取/販売ナニウルのスタッフブログ。ブランド品・時計・金・お酒・古銭などの買取実績と、高く売るコツをご紹介します。">
+<link rel="canonical" href="https://naniuru.example/blog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="買取/販売ナニウル">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="買取実績・お役立ちブログ｜買取/販売ナニウル（八王子）">
+<meta property="og:description" content="八王子の買取/販売ナニウルのスタッフブログ。ブランド品・時計・金・お酒・古銭などの買取実績と、高く売るコツをご紹介します。">
+<meta property="og:url" content="https://naniuru.example/blog.html">
+<meta property="og:image" content="https://naniuru.example/img/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/logo/favicon.png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -58,7 +70,7 @@ header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);b
 /* page head */
 .page-head{background:var(--green);color:#fff;padding:52px 0 46px;text-align:center}
 .page-head .en{font-family:var(--mont);font-size:11.5px;letter-spacing:.46em;color:var(--gold-lt);text-transform:uppercase;margin-bottom:12px}
-.page-head h1{font-family:var(--serif);font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:.16em}
+.page-head h1,.page-head .ph1{font-family:var(--serif);font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:.16em}
 
 /* breadcrumb */
 .crumb{font-size:12px;color:var(--grey);padding:18px 0;display:flex;flex-wrap:wrap;gap:6px}
@@ -199,6 +211,7 @@ footer{background:var(--green-deep);color:rgba(255,255,255,.85);padding:44px 0 3
   .logo img{height:34px}
 }
 </style>
+<script src="js/ga.js?v=20261130" defer></script>
 </head>
 <body>
 
@@ -211,7 +224,7 @@ footer{background:var(--green-deep);color:rgba(255,255,255,.85);padding:44px 0 3
 
 <header class="site">
   <div class="wrap head-in">
-    <a href="index.html" class="logo"><img src="img/logo/logo-h.png?v=20261105" alt="ナニウル｜八王子の高価買取専門店"></a>
+    <a href="index.html" class="logo"><img src="img/logo/logo-h.png?v=20261105" alt="買取/販売ナニウル｜八王子の買取店"></a>
     <div class="head-cta">
       <a class="btn green" href="https://lin.ee/ytLWsu7" target="_blank" rel="noopener">LINE査定</a>
       <a class="btn black" href="tel:0426205615">電話で相談する</a>
@@ -227,7 +240,7 @@ footer{background:var(--green-deep);color:rgba(255,255,255,.85);padding:44px 0 3
 
 <div class="page-head">
   <p class="en">Staff Blog</p>
-  <h1>ナニウルスタッフがお送りする<br>買取お役立ちブログ</h1>
+  <p class="ph1">ナニウルスタッフがお送りする<br>買取お役立ちブログ</p>
 </div>
 
 <div class="wrap">
@@ -286,7 +299,8 @@ footer{background:var(--green-deep);color:rgba(255,255,255,.85);padding:44px 0 3
 <footer>
   <div class="wrap">
     <div class="f-logo"><img src="img/logo/logo-h-white.png?v=20261105" alt="ナニウル" style="height:40px;width:auto;margin:0 auto 10px"></div>
-    <p>株式会社yxxk｜東京都公安委員会許可 第308832005363号</p>
+    <p>株式会社 yxxk｜東京都公安委員会許可 第308832005363号</p>
+    <p><a href="privacy.html" style="color:inherit">プライバシーポリシー</a></p>
     <p class="copy">© NANIURU — yxxk Co., Ltd. All rights reserved.</p>
   </div>
 </footer>
@@ -376,13 +390,18 @@ const listRow = p => `<a href="blog.html?post=${esc(p.slug)}"><time>${esc(p.date
 (function render(){
   const area = document.getElementById("postArea");
   const setDesc = t => { const m=document.querySelector('meta[name="description"]'); if(m) m.content=t; };
+  /* SEO：canonical と構造化データ（JS描画のページ用） */
+  const SITE_URL = document.querySelector('link[rel="canonical"]').href.replace(/\/blog\.html.*$/,"");
+  const setCanonical = u => { document.querySelector('link[rel="canonical"]').href = u; };
+  const addLd = o => { const s=document.createElement("script"); s.type="application/ld+json"; s.textContent=JSON.stringify(o); document.head.appendChild(s); };
+  const absUrl = u => /^https?:/.test(u) ? u : SITE_URL + "/" + String(u).replace(/^\.?\//,"");
 
   if(!post){
     /* 一覧モード（buy実績＋コラムを日付順・絞り込み対応） */
     const list = isFiltered ? FILTERED : ALL;
     const h1 = isFiltered ? `${filterLabel}の買取実績・記事一覧` : "記事一覧";
-    document.title = (isFiltered ? `${filterLabel}の買取実績・記事一覧` : "買取お役立ちブログ 一覧") + "｜ナニウル";
-    if(isFiltered) setDesc(`八王子の買取専門店ナニウルによる「${filterLabel}」の買取実績・お役立ち記事一覧。${fTag?`${fTag}の買取価格や高く売るコツを鑑定士がご紹介します。`:""}`);
+    document.title = (isFiltered ? `${filterLabel}の買取実績・記事一覧` : "買取実績・お役立ちブログ") + "｜買取/販売ナニウル（八王子）";
+    if(isFiltered) setDesc(`八王子の買取/販売ナニウルによる「${filterLabel}」の買取実績・お役立ち記事一覧。${fTag?`${fTag}の買取価格や高く売るコツを鑑定士がご紹介します。`:""}`);
     /* カテゴリ絞り込み時：そのカテゴリのブランドタグを表示 */
     let tagBar = "";
     if(fCat){
@@ -401,7 +420,19 @@ const listRow = p => `<a href="blog.html?post=${esc(p.slug)}"><time>${esc(p.date
     return;
   }
 
-  document.title = post.title + "｜ナニウル 買取お役立ちブログ";
+  document.title = post.title + "｜買取/販売ナニウル 買取お役立ちブログ";
+  setCanonical(`${SITE_URL}/blog.html?post=${encodeURIComponent(post.slug)}`);
+  addLd({"@context":"https://schema.org","@graph":[
+    {"@type":"BlogPosting","headline":post.title,
+     "datePublished":(post.date||"").replace(/\./g,"-"),
+     "image":(post.images||[]).map(absUrl),
+     "author":{"@type":"Organization","name":"買取/販売ナニウル","url":SITE_URL+"/"},
+     "publisher":{"@type":"Organization","name":"株式会社 yxxk","logo":{"@type":"ImageObject","url":SITE_URL+"/img/logo/logo-full.png"}},
+     "mainEntityOfPage":`${SITE_URL}/blog.html?post=${encodeURIComponent(post.slug)}`},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"HOME","item":SITE_URL+"/"},
+      {"@type":"ListItem","position":2,"name":"ブログ","item":SITE_URL+"/blog.html"},
+      {"@type":"ListItem","position":3,"name":post.title}]}]});
   setDesc((post.excerpt || (post.body||[])[0] || post.title).replace(/\[(?:画像|img|IMG)\s*\d+\]/g,"").slice(0,110));
 
   const body = renderBody(post);
