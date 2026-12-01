@@ -1,3 +1,5 @@
-# テスト公開中：本番公開時にこのファイルを削除（または Allow に変更）
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://naniuru.net/sitemap.xml
