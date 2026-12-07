@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30 10:01",
-  "place_name": "八幡町 本店・ナニウル横山町店・Re:naniuru －リ：ナニウル－・Re:naniuru 子安町店",
+  "updated": "2026-12-07 10:00",
+  "place_name": "八幡町 本店・ナニウル横山町店・Re:naniuru －リ：ナニウル－・Re:naniuru子安町店",
   "place_url": "https://maps.google.com/?cid=12592961814198062576&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "rating_avg": 4.9,
-  "ratings_total": 322,
+  "ratings_total": 338,
   "min_stars": 4,
   "stores": [
     {
@@ -11,28 +11,28 @@
       "label": "八幡町 本店",
       "url": "https://maps.google.com/?cid=12592961814198062576&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "rating": 4.8,
-      "total": 11
+      "total": 12
     },
     {
       "name": "買取/販売 ナニウル横山町店",
       "label": "ナニウル横山町店",
       "url": "https://maps.google.com/?cid=16844368980178539615&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "rating": 4.9,
-      "total": 181
+      "total": 188
     },
     {
       "name": "Re:naniuru －リ：ナニウル－",
       "label": "Re:naniuru －リ：ナニウル－",
       "url": "https://maps.google.com/?cid=10896798946545289485&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "rating": 4.8,
-      "total": 109
+      "total": 115
     },
     {
-      "name": "Re:naniuru 子安町店",
-      "label": "Re:naniuru 子安町店",
+      "name": "Re:naniuru子安町店",
+      "label": "Re:naniuru子安町店",
       "url": "https://maps.google.com/?cid=7337964069565257365&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "rating": 4.9,
-      "total": 21
+      "total": 23
     }
   ],
   "reviews": [
@@ -73,15 +73,6 @@
       "text": "入りやすく対応も説明も丁寧でした。\n初めての方にはオススメです。"
     },
     {
-      "author": "ポンズ",
-      "author_url": "https://www.google.com/maps/contrib/116340387137241558674/reviews",
-      "rating": 5,
-      "time": "2 週間前",
-      "published": "2026-11-13T10:13:05.563384497Z",
-      "store": "ナニウル横山町店",
-      "text": "K18の買取をして頂きました。\n終始丁寧でとても気持ちのいい対応でした。\nまた機会がありましたらお伺いさせていただきます、よろしくお願いいたします！"
-    },
-    {
       "author": "a sora",
       "author_url": "https://www.google.com/maps/contrib/112273797714452901768/reviews",
       "rating": 5,
@@ -91,19 +82,37 @@
       "text": "気さくで話しやすいスタッフの方で、楽しく買取していただきました。\n価格も納得できる価格で、他店の査定よりも高かったです。\nまた不用品があれば寄りますね。\nありがとうございます。"
     },
     {
+      "author": "丹野久美子",
+      "author_url": "https://www.google.com/maps/contrib/112112028433540674629/reviews",
+      "rating": 5,
+      "time": "過去 1 週間以内",
+      "published": "2026-12-01T02:09:42.455538379Z",
+      "store": "ナニウル横山町店",
+      "text": "初めて入ったけれども、とても親切で丁寧に貴金属を1点ずつ説明しながら買取していただきました。"
+    },
+    {
       "author": "イブちん（イブママ）",
       "author_url": "https://www.google.com/maps/contrib/104794159529220494075/reviews",
       "rating": 5,
-      "time": "2 週間前",
+      "time": "3 週間前",
       "published": "2026-11-15T05:47:41.390324722Z",
       "store": "ナニウル横山町店",
       "text": "しっかり目の前で査定してくださって高価買取していただきました。\nお店の雰囲気も落ち着いていてとても良かったです！"
     },
     {
+      "author": "Jurian Fox",
+      "author_url": "https://www.google.com/maps/contrib/111386385525758460793/reviews",
+      "rating": 5,
+      "time": "過去 1 週間以内",
+      "published": "2026-12-03T01:52:25.214205450Z",
+      "store": "Re:naniuru －リ：ナニウル－",
+      "text": "初めて来店しました。\n着なくなった古い毛皮のJKとショール合わせて5点とMJのTシャツを査定して頂きました。\n丁寧な査定をして頂きまして大満足でした。\nありがとうございました。"
+    },
+    {
       "author": "F ANJI",
       "author_url": "https://www.google.com/maps/contrib/115466480363539952450/reviews",
       "rating": 5,
-      "time": "4 週間前",
+      "time": "1 か月前",
       "published": "2026-10-31T22:19:16.455600720Z",
       "store": "Re:naniuru －リ：ナニウル－",
       "text": "今回、貴金属の買取をお願いしました！\n査定も丁寧に対応していただき、金額にも大変満足しています。\n安心してお任せすることができました。また機会があれば、ぜひ利用したいと思います！"
@@ -127,22 +136,13 @@
       "text": "ネックレスの買取をしていただき、査定前に目安の金額を知れたので安心してお願いすることができた。\nスタッフの方のご対応も良かった。"
     },
     {
-      "author": "aki aki",
-      "author_url": "https://www.google.com/maps/contrib/104300987251826192049/reviews",
+      "author": "松井至寿子",
+      "author_url": "https://www.google.com/maps/contrib/116839692639223084042/reviews",
       "rating": 5,
-      "time": "1 か月前",
-      "published": "2026-10-03T05:41:39.284432342Z",
+      "time": "1 週間前",
+      "published": "2026-11-28T02:49:03.524016392Z",
       "store": "Re:naniuru －リ：ナニウル－",
-      "text": "はじめて試しにこちらのお店に買取りしてもらいました。買取金額が思っていたより高額で、お店の方の対応も素晴らしいです。また、絶対に利用します。"
-    },
-    {
-      "author": "ゆきやん",
-      "author_url": "https://www.google.com/maps/contrib/115901351366810051160/reviews",
-      "rating": 5,
-      "time": "1 か月前",
-      "published": "2026-10-22T03:59:37.929289495Z",
-      "store": "Re:naniuru －リ：ナニウル－",
-      "text": "気さくな感じで入りやすく、金額も思いのほか良かったです！\n他店では金属の査定をしてもらえなかったけど、気持ちよくしていただけて有り難かったです。"
+      "text": "初めての来店でしたが、対応が感じ良く、よい雰囲気で品物を買取して頂きました"
     },
     {
       "author": "y",
@@ -150,7 +150,7 @@
       "rating": 5,
       "time": "2 か月前",
       "published": "2026-09-26T08:04:21.387957870Z",
-      "store": "Re:naniuru 子安町店",
+      "store": "Re:naniuru子安町店",
       "text": "店長の村上さん。とても丁寧にありがとうございました。買取金額も本当に大満足です！お話もすごく楽しく、時間があっという間でした！もう他のお店には行けません。これからも是非、よろしくお願いします。"
     },
     {
@@ -159,16 +159,16 @@
       "rating": 5,
       "time": "2 か月前",
       "published": "2026-09-13T08:41:45.021390716Z",
-      "store": "Re:naniuru 子安町店",
+      "store": "Re:naniuru子安町店",
       "text": "思わぬ高値で買い取って頂けて嬉しいです。\nありがとうございました(^｡^)"
     },
     {
       "author": "猫ハチ",
       "author_url": "https://www.google.com/maps/contrib/114994785670635207878/reviews",
       "rating": 5,
-      "time": "7 か月前",
+      "time": "8 か月前",
       "published": "2026-04-07T09:02:21.123365949Z",
-      "store": "Re:naniuru 子安町店",
+      "store": "Re:naniuru子安町店",
       "text": "再来店しました。いつもながら目の前でしっかり鑑定していただき納得の金額でした。こちらのお店は毎回査定額が高く、八王子で1番高く買い取ってもらえると思います。一度来店する価値はありますよ！"
     },
     {
@@ -177,7 +177,7 @@
       "rating": 5,
       "time": "4 か月前",
       "published": "2026-08-01T04:51:49.706661124Z",
-      "store": "Re:naniuru 子安町店",
+      "store": "Re:naniuru子安町店",
       "text": "とても親切で迅速にご対応いただきました。また利用したいです。したいです。"
     },
     {
@@ -186,14 +186,14 @@
       "rating": 5,
       "time": "3 か月前",
       "published": "2026-08-14T07:10:13.364586978Z",
-      "store": "Re:naniuru 子安町店",
+      "store": "Re:naniuru子安町店",
       "text": "丁寧で素早い査定でとても助かりました。"
     },
     {
       "author": "植田博",
       "author_url": "https://www.google.com/maps/contrib/105176849036139343102/reviews",
       "rating": 4,
-      "time": "過去 1 週間以内",
+      "time": "1 週間前",
       "published": "2026-11-23T02:32:59.611867834Z",
       "store": "ナニウル横山町店",
       "text": "お酒の買取りの場所を探してまして、数か所行かせていただいて、対応がとても良かったので、こちらにしました。ありがとうございます。"
