@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 10:00",
+  "updated": "2026-12-18 18:58",
   "published": "",
   "source": "田中貴金属 店頭買取価格（税込）ベース（自動取得・公表 ）",
   "unit": "円/g",
@@ -13,51 +13,51 @@
         "key": "K24IG",
         "label": "K24 IG",
         "sub": "インゴット",
-        "price": 20808,
-        "change": -135
+        "price": 20653,
+        "change": -155
       },
       "items": [
         {
           "key": "K24",
           "label": "K24",
           "rate": 0.9991,
-          "price": 20789
+          "price": 20634
         },
         {
           "key": "K22",
           "label": "K22",
           "rate": 0.9182,
-          "price": 19106
+          "price": 18964
         },
         {
           "key": "K20",
           "label": "K20",
           "rate": 0.821,
-          "price": 17083
+          "price": 16956
         },
         {
           "key": "K18",
           "label": "K18",
           "rate": 0.7731,
-          "price": 16087
+          "price": 15967
         },
         {
           "key": "K14",
           "label": "K14",
           "rate": 0.5732,
-          "price": 11927
+          "price": 11838
         },
         {
           "key": "K10",
           "label": "K10",
           "rate": 0.4142,
-          "price": 8619
+          "price": 8554
         },
         {
           "key": "K9",
           "label": "K9",
           "rate": 0.37,
-          "price": 7699
+          "price": 7642
         }
       ]
     },
@@ -70,33 +70,33 @@
         "key": "Pt1000IG",
         "label": "Pt1000 IG",
         "sub": "インゴット",
-        "price": 7225,
-        "change": -13
+        "price": 7223,
+        "change": -2
       },
       "items": [
         {
           "key": "Pt1000",
           "label": "Pt1000",
           "rate": 0.9952,
-          "price": 7190
+          "price": 7188
         },
         {
           "key": "Pt950",
           "label": "Pt950",
           "rate": 0.9405,
-          "price": 6795
+          "price": 6793
         },
         {
           "key": "Pt900",
           "label": "Pt900",
           "rate": 1.022,
-          "price": 7384
+          "price": 7382
         },
         {
           "key": "Pt850",
           "label": "Pt850",
           "rate": 0.98,
-          "price": 7081
+          "price": 7079
         }
       ]
     },
@@ -109,27 +109,27 @@
         "key": "SV1000IG",
         "label": "SV1000 IG",
         "sub": "インゴット",
-        "price": 241.45,
-        "change": 0.11
+        "price": 227.15,
+        "change": -14.3
       },
       "items": [
         {
           "key": "SV1000",
           "label": "SV1000",
           "rate": 0.967,
-          "price": 233.48
+          "price": 219.65
         },
         {
           "key": "SV925",
           "label": "SV925",
           "rate": 0.873,
-          "price": 210.79
+          "price": 198.3
         },
         {
           "key": "SV",
           "label": "SV",
           "rate": 0.81,
-          "price": 195.57
+          "price": 183.99
         }
       ]
     }
@@ -137,74 +137,74 @@
   "metals": {
     "K24IG": {
       "label": "K24 IG",
-      "price": 20808,
-      "change": -135
+      "price": 20653,
+      "change": -155
     },
     "K24": {
       "label": "K24",
-      "price": 20789
+      "price": 20634
     },
     "K22": {
       "label": "K22",
-      "price": 19106
+      "price": 18964
     },
     "K20": {
       "label": "K20",
-      "price": 17083
+      "price": 16956
     },
     "K18": {
       "label": "K18",
-      "price": 16087
+      "price": 15967
     },
     "K14": {
       "label": "K14",
-      "price": 11927
+      "price": 11838
     },
     "K10": {
       "label": "K10",
-      "price": 8619
+      "price": 8554
     },
     "K9": {
       "label": "K9",
-      "price": 7699
+      "price": 7642
     },
     "Pt1000IG": {
       "label": "Pt1000 IG",
-      "price": 7225,
-      "change": -13
+      "price": 7223,
+      "change": -2
     },
     "Pt1000": {
       "label": "Pt1000",
-      "price": 7190
+      "price": 7188
     },
     "Pt950": {
       "label": "Pt950",
-      "price": 6795
+      "price": 6793
     },
     "Pt900": {
       "label": "Pt900",
-      "price": 7384
+      "price": 7382
     },
     "Pt850": {
       "label": "Pt850",
-      "price": 7081
+      "price": 7079
     },
     "SV1000IG": {
       "label": "SV1000 IG",
-      "price": 241.45,
-      "change": 0.11
+      "price": 227.15,
+      "change": -14.3
     },
     "SV1000": {
       "label": "SV1000",
-      "price": 233.48
+      "price": 219.65
     },
     "SV925": {
       "label": "SV925",
-      "price": 210.79
+      "price": 198.3
     },
     "SV": {
       "label": "SV",
-      "price": 195.57
+      "price": 183.99
     }
   }
 }
